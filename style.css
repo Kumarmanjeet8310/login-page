@@ -1,0 +1,119 @@
+/* =========================
+   Reset Default Settings
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* =========================
+   Body Styling
+========================= */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =========================
+   Login Card
+========================= */
+.login-container {
+    background-color: #ffffff;
+    padding: 40px;
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.login-container:hover {
+    transform: translateY(-5px);
+}
+
+/* =========================
+   Heading
+========================= */
+.login-container h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.subtitle {
+    margin-bottom: 25px;
+    color: #777;
+    font-size: 14px;
+}
+
+/* =========================
+   Input Fields
+========================= */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-size: 14px;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.input-group input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.4);
+}
+
+/* =========================
+   Button Styling
+========================= */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #667eea;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #5a67d8;
+    transform: scale(1.02);
+}
+
+/* =========================
+   Register Section
+========================= */
+.register {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #555;
+}
+
+.register a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register a:hover {
+    text-decoration: underline;
+}
